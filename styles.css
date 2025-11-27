@@ -1,0 +1,174 @@
+/* Variables para colores de acento */
+:root {
+    --bg: #0b0b0d;
+    --muted: #9aa4af;
+    --accent: #4b7e91;
+    --card: #0f1113;
+    --glow: rgba(16, 22, 28, 0.6);
+}
+
+/* Tipografía */
+* { font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; }
+
+/* Layout */
+#wrapper { min-height: 100vh; transition: all .25s ease; }
+.sidebar { width: 230px; min-height: 100vh; background: linear-gradient(180deg, rgba(255,255,255,0.01), transparent); }
+#wrapper.toggled .sidebar { margin-left: -240px; }
+
+/* Sidebar items: hover más profesional (no azul brillante) */
+.list-group-item {
+    border: 0;
+    padding: 0.85rem 1rem;
+    transition: transform .12s ease, background .12s ease, box-shadow .12s ease;
+    color: var(--muted);
+    background: transparent;
+    display: flex;
+    align-items: center;
+}
+.list-group-item:hover {
+    background: rgba(255,255,255,0.02);
+    transform: translateX(6px);
+    box-shadow: 0 6px 18px rgba(2,16,24,0.45);
+    color: #fff;
+}
+
+/* Link activo: borde sutil y destaque profesional */
+.active-link {
+    background: linear-gradient(90deg, rgba(40,198,255,0.06), transparent);
+    color: #e6f9ff !important;
+    border-left: 3px solid rgba(40,198,255,0.9);
+    box-shadow: inset 4px 0 8px rgba(40,198,255,0.03);
+}
+
+/* Cards */
+.custom-card-glow {
+    background: linear-gradient(180deg, rgba(255,255,255,0.01), rgba(0,0,0,0.02));
+    box-shadow: 0 8px 30px rgba(2,16,24,0.6);
+    border-radius: 0.6rem;
+    border: 1px solid rgba(255,255,255,0.03);
+}
+.card .card-title { font-weight: 700; }
+
+/* Formularios / inputs */
+.form-control-dark {
+    background: rgba(255,255,255,0.02);
+    border: 1px solid rgba(255,255,255,0.06);
+    color: #e9eef3;
+    padding: 0.6rem 0.75rem;
+    border-radius: 0.45rem;
+}
+.form-control-dark:focus {
+    box-shadow: 0 8px 30px rgba(40,198,255,0.06);
+    border-color: rgba(40,198,255,0.9);
+    color: #fff;
+    outline: none;
+}
+
+/* Navbar */
+.navbar .btn-outline-light { border-color: rgba(255,255,255,0.08); }
+.navbar-text { font-size: .95rem; }
+
+/* Botones */
+.btn-info {
+    background: linear-gradient(180deg, var(--accent), #16a6d9);
+    border-color: rgba(24,160,210,0.9);
+    color: #021018;
+    box-shadow: 0 6px 18px rgba(16, 198, 255, 0.08);
+}
+.btn-outline-info {
+    color: var(--accent);
+    border-color: rgba(40,198,255,0.12);
+}
+
+/* Login card */
+.login-card {
+    width: 420px;
+    max-width: 94%;
+    padding: 1.6rem;
+    border-radius: 0.75rem;
+    border: 1px solid rgba(255,255,255,0.04);
+    box-shadow: 0 12px 40px rgba(2,16,24,0.6);
+    background: linear-gradient(180deg, rgba(255,255,255,0.01), rgba(0,0,0,0.02));
+}
+
+/* Responsive */
+@media (max-width:767px) {
+    .sidebar { position: absolute; z-index: 1040; }
+    #wrapper.toggled .sidebar { margin-left: 0; }
+}
+
+/* Texto */
+.text-secondary { color: var(--muted) !important; }
+.text-info { color: var(--accent) !important; }
+.text-white { color: #fff !important; }
+
+
+
+/* Login split layout */
+.login-container {
+    gap: 0;
+}
+
+.login-visual {
+    flex: 1;
+    background: linear-gradient(135deg, rgba(40,198,255,0.05), transparent);
+    padding: 2rem;
+    min-height: 100vh;
+}
+
+.login-form-wrapper {
+    flex: 0 0 420px;
+    padding: 2rem 1.5rem;
+    background: linear-gradient(180deg, rgba(255,255,255,0.005), transparent);
+}
+
+.login-card {
+    width: 100%;
+    padding: 1.6rem;
+    border-radius: 0.75rem;
+    border: 1px solid rgba(255,255,255,0.04);
+    box-shadow: 0 12px 40px rgba(2,16,24,0.6);
+    background: linear-gradient(180deg, rgba(255,255,255,0.01), rgba(0,0,0,0.02));
+    transition: transform .28s cubic-bezier(.2,.8,.2,1), opacity .28s;
+}
+
+.login-card:hover {
+    transform: translateY(-4px);
+}
+
+.show-pass {
+    position: absolute;
+    right: .45rem;
+    bottom: .75rem;
+    top: auto;
+    border: 0;
+    background: transparent;
+    color: var(--muted);
+}
+
+.show-pass:hover {
+    color: #fff;
+}
+
+/* Responsive: en mobile, solo el formulario (gif se oculta) */
+@media (max-width: 1024px) {
+    .login-form-wrapper {
+        flex: 1;
+        padding: 1rem;
+    }
+    .login-card {
+        width: 100%;
+        max-width: 420px;
+    }
+}
+
+@media (max-width: 768px) {
+    .login-container {
+        padding: 1rem;
+    }
+    .login-form-wrapper {
+        padding: .5rem;
+    }
+}
+
+/* ...existing code... */
