@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RETROCODE - Tu Comunidad Retro Gamer</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header class="main-header">
+            <h1 class="logo">RETROCODE</h1>
+            <p>Tu comunidad definitiva para videojuegos clásicos</p>
+        </header>
+
+        <main class="content-grid">
+            <section class="card hero-card">
+                <h2>¡Bienvenido a la Sala de Arcade!</h2>
+                <div class="arcade-machine-icon"></div> <p>No existe comunidad más molona que la de los prodigios de la era de los videojuegos. Mwang oans, tenaan mule claenbon cionoteapes. He posilia he gap-le olanvod y otots uale reas pomar toaas es tentto de pdeias ajute naoan da nabnfaopas.</p>
+            </section>
+
+            <section class="card entertain-card">
+                <div class="icon-placeholder mushroom-icon"></div> <h3>Entretener</h3>
+                <p>Contenido divertido y nostálgico que te hace revivir momentos épicos.</p>
+            </section>
+
+            <section class="card connect-card">
+                <div class="icon-placeholder multiplayer-icon"></div> <h3>Conectar</h3>
+                <p>Comunidad donde los amantes del retro games comparten su pasión.</p>
+            </section>
+
+            <section class="card inform-card">
+                <div class="icon-placeholder newspaper-icon"></div> <h3>Informar</h3>
+                <p>Las mejores reseñas, análisis y curiosidades sobre juegos que marcan la historia.</p>
+            </section>
+
+            <section class="card form-card">
+                <div class="icon-placeholder floppy-icon"></div> <h3>Formorum</h3>
+                <p>¿Listo para sumergirte en el mundo de los videojuegos clásicos?</p>
+                <button class="btn-connect">CONECTAR</button>
+            </section>
+        </main>
+    </div>
+</body>
+</html>
+
+
+<style>
+
+    :root {
+    --color-bg-dark: #2F2147; /* Púrpura Oscuro / Berinjela */
+    --color-primary-neon-cyan: #00FFFF; /* Cian vibrante */
+    --color-accent-orange: #FF8C00; /* Naranja brillante */
+    --color-text-light: #F0F0F0; /* Blanco Roto */
+    --color-text-dark: #CCCCCC; /* Gris claro para texto secundario */
+    --font-pixel: 'Press Start 2P', cursive;
+    --font-body: 'Roboto', sans-serif;
+}
+
+body {
+    margin: 0;
+    font-family: var(--font-body);
+    color: var(--color-text-light);
+    background-color: var(--color-bg-dark);
+    display: flex;
+    justify-content: center;
+    align-items: flex-start; /* Alinea al inicio para que el contenido no se centre verticalmente si es largo */
+    min-height: 100vh;
+    padding: 20px;
+    box-sizing: border-box;
+    /* Fondo con textura sutil de scanline o patrón de 8-bits */
+    background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="10" height="10" viewBox="0 0 10 10"><rect fill="%232F2147" width="10" height="10"/><rect fill="%233A2B5B" x="0" y="0" width="1" height="1"/><rect fill="%233A2B5B" x="2" y="2" width="1" height="1"/><rect fill="%233A2B5B" x="4" y="4" width="1" height="1"/><rect fill="%233A2B5B" x="6" y="6" width="1" height="1"/><rect fill="%233A2B5B" x="8" y="8" width="1" height="1"/></svg>');
+    background-repeat: repeat;
+}
+
+.container {
+    width: 100%;
+    max-width: 1200px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.main-header {
+    text-align: center;
+    padding: 20px 0;
+}
+
+.main-header .logo {
+    font-family: var(--font-pixel);
+    font-size: 3em;
+    color: var(--color-primary-neon-cyan);
+    text-shadow: 0 0 10px var(--color-primary-neon-cyan), 0 0 20px rgba(0, 255, 255, 0.5); /* Efecto neón */
+    margin-bottom: 10px;
+}
+
+.main-header p {
+    font-size: 1.1em;
+    color: var(--color-text-dark);
+}
+
+.content-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap:
+    
+</style>
